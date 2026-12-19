@@ -1,6 +1,6 @@
 ---
 name: sigmaos-iloveimg-maintenance
-description: Maintain SigmaOS-iloveimg (system): SigmaOS iLoveIMG — Image processing component
+description: "Maintain SigmaOS-iloveimg (system): SigmaOS iLoveIMG — Image processing component"
 ---
 
 # SigmaOS-iloveimg Maintenance & Parity Skill
