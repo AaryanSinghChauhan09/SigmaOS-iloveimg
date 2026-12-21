@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS iLoveIMG — Image processing component
+- **Description:** iLoveIMG image processing library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-iloveimg` · Version `0.1.0` · Kind `-iloveimg` · Category `image-tools`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
