@@ -3,7 +3,7 @@ name = "sigmaos_iloveimg"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS iLoveIMG — Image processing component"
+description = "iLoveIMG image processing library"
 
 [[bin]]
 name = "iloveimg"
