@@ -1,6 +1,6 @@
 # SigmaOS-iloveimg
 
-- **Description:** SigmaOS iLoveIMG — Image processing component
+- **Description:** iLoveIMG image processing library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
